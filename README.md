@@ -5,7 +5,7 @@
 
 Two of three steps match. One is flat. This is not a correlation coefficient.
 
-The earlier README described a live product. This tree does not ship that.
+This repository is a **lab and educational example**: pure, unit-tested rules that count steps moving the same way. It is not a live product, and it does not compute or chart a correlation coefficient.
 
 ## What is actually in the repo
 
